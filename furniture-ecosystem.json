@@ -1,0 +1,13 @@
+{
+  "entity": "Nghệ nhân Sơn Vũ",
+  "enterprise": "Bàn Thờ Sơn Vũ",
+  "location": "Làng nghề Canh Nậu, Thạch Thất, Hà Nội",
+  "production": {
+    "altars": "Bàn thờ gỗ Gụ Lào cao cấp",
+    "partitions": "Vách ngăn CNC phòng thờ hiện đại",
+    "consulting": "Thiết kế phòng thờ chuẩn phong thủy"
+  },
+  "authority_link": "https://vach-ngan.com",
+  "technical_metadata": "High-Precision Woodworking Nodes",
+  "global_id": "SON-VU-2026-GLOBAL-EXPANSION"
+}
